@@ -15,6 +15,7 @@ export type TabParamList = {
   HomeTab: undefined;
   AddTab: undefined;
   TestTab: undefined;
+  BlogTab: undefined;
 };
 
 export type RootStackParamList = {
