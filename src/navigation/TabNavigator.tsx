@@ -6,6 +6,7 @@ import AddScreen from '../screens/AddScreen';
 import { TabParamList } from '../types';
 import { colors } from '../theme';
 import ProfileScreen from '../screens/ProfileScreen';
+import BlogScreen from '../screens/BlogScreen';
 
 const Tab = createBottomTabNavigator<TabParamList>();
 
@@ -40,6 +41,10 @@ export default function TabNavigator() {
               iconName = focused ? 'person' : 'person-outline';
               break;
 
+            case 'BlogTab':
+              iconName = focused ? 'blog' : 'blog-outline';
+              break;
+
             default:
               iconName = 'ellipse';
           }
@@ -63,6 +68,12 @@ export default function TabNavigator() {
         name="ProfileTab"
         component={ProfileScreen}
         options={{ title: 'Profile' }}
+      />
+
+      <Tab.Screen
+        name="BlogTab"
+        component={BlogScreen}
+        options={{ title: 'Blog' }}
       />
     </Tab.Navigator>
   );
