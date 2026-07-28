@@ -44,9 +44,6 @@ export default function TabNavigator() {
             case 'BlogTab':
               iconName = focused ? 'blog' : 'blog-outline';
               break;
-            case 'TestTab':
-              iconName = focused ? 'test' : 'blog-outline';
-              break;
 
             default:
               iconName = 'ellipse';
