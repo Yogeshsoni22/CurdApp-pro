@@ -44,6 +44,9 @@ export default function TabNavigator() {
             case 'BlogTab':
               iconName = focused ? 'blog' : 'blog-outline';
               break;
+            case 'TestTab':
+              iconName = focused ? 'test' : 'blog-outline';
+              break;
 
             default:
               iconName = 'ellipse';
@@ -65,15 +68,15 @@ export default function TabNavigator() {
       />
 
       <Tab.Screen
-        name="ProfileTab"
-        component={ProfileScreen}
-        options={{ title: 'Profile' }}
-      />
-
-      <Tab.Screen
         name="BlogTab"
         component={BlogScreen}
         options={{ title: 'Blog' }}
+      />
+
+      <Tab.Screen
+        name="ProfileTab"
+        component={ProfileScreen}
+        options={{ title: 'Profile' }}
       />
     </Tab.Navigator>
   );

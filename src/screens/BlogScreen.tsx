@@ -71,7 +71,7 @@ export default function BlogScreen() {
 
         <TouchableOpacity
           style={styles.button}
-          onPress={() => Alert.alert(item.title)}
+          onPress={() => Alert.alert(item.title + ' selected!')}
         >
           <Text style={styles.buttonText}>More Information</Text>
         </TouchableOpacity>
